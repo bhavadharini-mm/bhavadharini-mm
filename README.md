@@ -12,10 +12,12 @@ I'm a Final Year Computer Science Engineering student passionate about building 
 - **Tools:** Git, GitHub, VS Code
 
 ### 🚀 Featured Projects
-- **SkillBridge** – Smart Freelance Marketplace Platform
-- **AI DermaCare** – AI-Powered Skincare Recommendation System
-- **AI Resume Builder** – AI-Based Resume Creation Tool
-- **To-Do List** – Task Management Web Application
+
+- **[SkillBridge](https://github.com/bhavadharini-mm/SkillBridge)** – Smart Freelance Marketplace Platform
+- **[AI DermaCare](https://github.com/bhavadharini-mm/AI-Powered-Personalized-Skincare-Recommendation-System)** – AI-Powered Skincare Recommendation System
+- **[AI Resume Builder](https://github.com/bhavadharini-mm/ai-resume-builder)** – AI-Based ATS Resume Builder
+- **[To-Do List](https://github.com/bhavadharini-mm/To-Do-List-Web-Application)** – Task Management Web Application
+- **[Personal Portfolio](https://github.com/bhavadharini-mm/Bhavadharini-Portfolio)** – Responsive React Portfolio Website
 
 ### 🎯 Career Interests
 Full Stack Development | Software Engineering | Artificial Intelligence | Generative AI
